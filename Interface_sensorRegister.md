@@ -1,7 +1,7 @@
-[MENU]
+## Interface_sensorRegister
 
 
-####1.通过传感器昵称获取其id
+#### 1.通过传感器昵称获取其id
 
 **/sensor/register/get_id_nickname.do**
 
@@ -53,7 +53,7 @@ or
 
 ------
 
-####2.获取具体传感器1
+#### 2.获取具体传感器1
 
 **/sensor/register/get_sensor.do**
 
@@ -101,7 +101,7 @@ fail
 
 ------
 
-####模板
+#### 模板
 
 **/product/.do**
 
